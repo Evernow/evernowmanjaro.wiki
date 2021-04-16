@@ -19,7 +19,7 @@ GPUs supported by the main drivers can be found here under supported products: h
 
 GPUs supported by the LTS branch can be found here under supported products: https://www.nvidia.com/Download/driverResults.aspx/168290/en-us
 
-Manjaro has dropped support for older Nvidia drivers due to Nvidia themselves dropping support for them. [While there are methods to patch them back in](https://forum.manjaro.org/t/howto-get-legacy-340xx-nvidia-drivers-back/46969), I do not intend to do so, as the testing would have to fall back on me to make sure downgrading packages will not break other packages.
+If your GPU is not supported by either of these two drivers, then you must use the open source drivers with work for every single Nvidia GPU released after 1998. However for GPUs released after ~2010 it is not a suitable way to stress test a GPU.
 
 
 
