@@ -18,7 +18,7 @@ If you can see the wallpaper:
 
 ![](https://cdn.discordapp.com/attachments/185808757115191296/832286001367875664/thumb-1920-1002134.png)
 
-But not the icons or task bar, this more than likely means there is an overscanning issue, this is most common if you have multiple monitors with different resolutions. Go ahead and press your start menu or F12 keys, your start menu or command prompt from the top should open up, confirming this. 
+But not the icons or task bar, this more than likely means there is an overscanning issue (you can confirm this by seeing if you can see the full wallpaper, see the cute little bowtie at the top of Chika's head, that's where your desktop icons would be!), this is most common if you have multiple monitors with different resolutions. Go ahead and press your start menu or F12 keys, your start menu or command prompt from the top should open up, confirming this. 
 
 Best solution is to probably just shutdown, then boot up with only one monitor. That, or mess with your monitor's settings to make the full display show up.
 
