@@ -42,4 +42,8 @@ You see this when your USB drive's partition table is MBR instead of GPT, this h
 
 ![](https://i.imgur.com/mWf15Rf.png)
 
+8. Make sure that Partition scheme is "GPT, Target system is UEFI (non CSM), and that File system is "Fat32"
+
+![](https://i.imgur.com/75tIwMC.png)
+
 ![](https://i.imgur.com/kf6W2pk.jpg)
