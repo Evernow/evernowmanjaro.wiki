@@ -30,21 +30,64 @@
 
 You should see something similar to this, if you see MBR under partition scheme then [you must follow this section before continuing](https://github.com/Evernow/evernowmanjaro/wiki/Rufus-shows-only-MBR)
 
+4. Click the "Select Icon" next to the "Disk or ISO image" dropdown menu.
+
+![](https://i.imgur.com/xk8E3TD.png)
+
+5. Select the ISO you downloaded from the Google Drive link earlier
+
+![](https://i.imgur.com/GtL6Fup.png)
+
+6. Click the checkmark icon to the left of select
+
+![](https://i.imgur.com/ymS0uUY.png)
+
+7. Go to [this text file here](https://raw.githubusercontent.com/Evernow/evernowmanjaro/main/LatestISOChecksumMD5.txt), the string of characters and characters have to match with the MD5 one you get in Rufus. If it does not it likely means your download was corrupted, try downloading it again.
+
+![](https://i.imgur.com/tSU83Sl.png)
+
+8. Make sure that Partition scheme is "GPT, Target system is UEFI (non CSM), and that File system is "Fat32"
+
+![](https://i.imgur.com/75tIwMC.png)
+
+9. After all this is done click start
+
+![](https://i.imgur.com/OLrrjoI.png)
 
 
+10. Once done flashing, shutdown, go into BIOS / UEFI on the computer you wish to troubleshoot (this has its own wiki: https://www.reddit.com/r/24hoursupport/wiki/enteringbios ) making the USB you flashed the top boot priority, you may also need to disable secure boot before saving and exiting bios.
 
-5. Once done flashing, shutdown, go into BIOS / UEFI on the computer you wish to troubleshoot (this has its own wiki: https://www.reddit.com/r/24hoursupport/wiki/enteringbios ) making the USB you flashed the top boot priority, you may also need to disable secure boot before saving and exiting bios.
-6. Once booted in you will see a welcome to manjaro screen, using your arrow keys to scroll to driver, if you have an AMD or Intel GPU, select `Open source drivers`. If you have an Nvidia GPU select `Proprietary drivers`.
+
+11. Once booted in you will see a welcome to manjaro screen, using your arrow keys to scroll to driver, if you have an AMD or Intel GPU, select `Open source drivers`. If you have an Nvidia GPU select `Proprietary drivers`.
 ![alt text](https://b.thumbs.redditmedia.com/sT__G66niEkmufUHLXiNTybPzealUticrwdEp0xplNk.png)
-7. Scroll with your arrow keys to boot with the appropriate driver.
-8. Once booted in close the installer window, you do not need to install Manjaro.
+
+
+12. Scroll with your arrow keys to boot with the appropriate driver.
+
 
 
 ## GPU Stress testing
 1. Go to your desktop and click the "GPU Stress test" desktop file.
-2. You will see three windows pop up, one will be glmark, which will just show random models, leave that alone. Another one will be furmark which will take up your entire screen. Go to the top right and click the left most icon to minimize it. After that you will see Unigine Heaven. Click start.
-3. Run these three at the same time for about an hour.
+
+2. You will see three windows pop up, one will be glmark, which will just show random models, leave that alone. Another one will be furmark which will take up your entire screen. Go to the top right and click the left most icon to minimize it. After that you will see Unigine Heaven. Click start after making sure to disabling fullscreen by unchecking the fullscreen box.
+
+3. Run these three at the same time for about an hour. You can launch the "GPU monitoring" application by clicking it on the desktop to see temps and GPU usage 
+
 
 ## CPU Stress test
+
+
 1. Go to your desktop and click the "CPU Stress test" desktop file.
-2. You will see a command window open up, answer no at the survey, the rest can be left at default (just spam the enter key, this is being worked on)
+
+
+2. You will see a command window open up, at the end you will see `Join Gimps? (Y=Yes, N=Just stress testing) (Y): ` enter N then press your enter key.
+
+3. You will then see `Number of torture test threads to run (12):`, press enter at this which will stress all your threads by default.
+
+4. Then you will see `Type of torture test to run (4):`, press enter again which will run all the tests.
+
+5. At last, you will see `Customize settings (N):`, press enter once again, then at the `Run a weaker torture test (not recommended) (N):` press enter again.
+
+6. Finally, you will see `Accept the answers above? (Y):`, press enter AGAIN... at this... now you will see a bunch of worker text files. 
+
+7. If you want to make sure it's working, open up "System Monitor" by looking it up in the search menu at the bottom left, your CPU usage should be at a near 100%
