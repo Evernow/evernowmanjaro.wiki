@@ -1,5 +1,7 @@
 # Rufus does not show GPT, only MBR.
 
+![](https://i.imgur.com/MxmF3JL.png)
+
 ## Description: 
 
 ![problem](https://i.imgur.com/8wyrnv9.png)
