@@ -21,3 +21,9 @@ If you can see the wallpaper:
 But not the icons or task bar, this more than likely means there is an overscanning issue, this is most common if you have multiple monitors with different resolutions. Go ahead and press your start menu or F12 keys, your start menu or command prompt from the top should open up, confirming this. 
 
 Best solution is to probably just shutdown, then boot up with only one monitor. That, or mess with your monitor's settings to make the full display show up.
+
+## "Secure boot" related error
+
+![](https://kb.stonegroup.co.uk/kb_upload/image/asus_secure_boot_violation_2.PNG)
+
+Due to signing images being a royal pain in the ass and this being a modified ISO of Manjaro, I don't intend to do so, at least in the near future. For this reason you must turn off secure boot.
