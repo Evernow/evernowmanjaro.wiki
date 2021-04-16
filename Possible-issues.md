@@ -1,5 +1,7 @@
 # Possible issues you may encounter
 
+![](https://steamuserimages-a.akamaihd.net/ugc/790861604717293939/4BABF38E6B7710889243A9E90446BA82632DD2E8/)
+
 ## Stuck at "Reached target Graphical Interface"
 
 ![](https://blog.paranoidpenguin.net/wp-content/uploads/2018/03/Arch-TargetMulti-User-System.png)
