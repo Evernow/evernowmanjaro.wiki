@@ -1,3 +1,5 @@
+![](https://i.imgur.com/dByTyKT.jpg)
+
 ## Requirements
 
 1. 4 GB of ram
