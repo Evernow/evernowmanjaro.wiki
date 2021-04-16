@@ -19,7 +19,7 @@ GPUs supported by the main drivers can be found here under supported products: h
 
 GPUs supported by the LTS branch can be found here under supported products: https://www.nvidia.com/Download/driverResults.aspx/168290/en-us
 
-If your GPU is not supported by either of these two drivers, then you must use the open source drivers with work for every single Nvidia GPU released after 1998. However for GPUs released after ~2010 it is not a suitable way to stress test a GPU.
+If your GPU is not supported by either of these two drivers, then you must use the open source drivers which work for every single Nvidia GPU released after 1998. However for GPUs released after ~2010 it is not a suitable way to stress test a GPU.
 
 
 
