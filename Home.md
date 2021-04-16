@@ -60,13 +60,22 @@ You should see something similar to this, if you see MBR under partition scheme 
 10. Once done flashing, shutdown, go into BIOS / UEFI on the computer you wish to troubleshoot (this has its own wiki: https://www.reddit.com/r/24hoursupport/wiki/enteringbios ) making the USB you flashed the top boot priority, you may also need to disable secure boot before saving and exiting bios.
 
 
-11. Once booted in you will see a welcome to manjaro screen, using your arrow keys to scroll to driver, if you have an AMD or Intel GPU, select `Open source drivers`. If you have an Nvidia GPU select `Proprietary drivers`.
+11. Once booted in you will see a welcome to manjaro screen, using your arrow keys to scroll to driver.
+
+If you have an AMD or Intel GPU, select `Open source drivers`. 
+
+If you have an Nvidia GPU select `Proprietary drivers`.
+
+
 ![alt text](https://b.thumbs.redditmedia.com/sT__G66niEkmufUHLXiNTybPzealUticrwdEp0xplNk.png)
 
 
 12. Scroll with your arrow keys to boot with the appropriate driver.
 
 
+
+
+![](https://i.imgur.com/MGSXrdf.png)
 
 ## GPU Stress testing
 1. Go to your desktop and click the "GPU Stress test" desktop file.
