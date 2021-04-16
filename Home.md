@@ -1,8 +1,38 @@
+## Requirements
+
+1. 4 GB of ram
+
+2. A 4 GB USB stick
+
+3. A working internet connection to download the ISO and etcher. Internet connection is not required afterwards
+
 ## Getting it setup
-1. Download the ISO, latest download will always be stored [in this text file, simply copy the text file and put it in your browser](https://github.com/Evernow/evernowmanjaro/blob/main/LatestISO.txt)
-2. Download Balena Etcher (scroll down and click download on "Etcher for Windows (x86|x64) (Installer)"): https://www.balena.io/etcher/ 
-3. Save both files on a working computer, neither however can be saved in the USB you are about to use to make this.
-4. Run etcher, click "Flash from file" then select the Manjaro ISO you downloaded. Then select target as the USB (MAKE SURE IT IS EMPTY, EVERYTHING ON IT WILL BE DELETED OTHERWISE) and finally click flash.
+
+1. Download the ISO, latest download will always be stored [in this text file, simply copy the text file and put it in your browser](https://raw.githubusercontent.com/Evernow/evernowmanjaro/main/LatestISO.txt). Copy paste it to your browser's address bar.
+
+**DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. I REPEAT DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. DOWNLOAD THEM TO SOMEWHERE LIKE YOUR DESKTOP OR DOWNLOADS FOLDER.**
+![](https://i.imgur.com/KaHf07D.png)
+
+**DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. I REPEAT DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. DOWNLOAD THEM TO SOMEWHERE LIKE YOUR DESKTOP OR DOWNLOADS FOLDER.**
+
+2. Download the latest Rufus release [from here](https://rufus.ie/en_US/), simply scroll down to Download and download the latest release.
+
+**DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. I REPEAT DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. DOWNLOAD THEM TO SOMEWHERE LIKE YOUR DESKTOP OR DOWNLOADS FOLDER.**
+
+![](https://i.imgur.com/WFoIdRi.png)
+
+**DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. I REPEAT DO NOT DOWNLOAD THESE FILES TO THE USB YOU ARE GOING TO BE USING. DOWNLOAD THEM TO SOMEWHERE LIKE YOUR DESKTOP OR DOWNLOADS FOLDER.**
+
+3. Open up rufus once you have both the ISO downloaded and the USB you are going to be using plugged in.
+
+![](https://i.imgur.com/LR2dFYo.png)
+
+
+You should see something similar to this, if you see MBR under partition scheme then [you must follow this section before continuing](https://github.com/Evernow/evernowmanjaro/wiki/Rufus-shows-only-MBR)
+
+
+
+
 5. Once done flashing, shutdown, go into BIOS / UEFI on the computer you wish to troubleshoot (this has its own wiki: https://www.reddit.com/r/24hoursupport/wiki/enteringbios ) making the USB you flashed the top boot priority, you may also need to disable secure boot before saving and exiting bios.
 6. Once booted in you will see a welcome to manjaro screen, using your arrow keys to scroll to driver, if you have an AMD or Intel GPU, select `Open source drivers`. If you have an Nvidia GPU select `Proprietary drivers`.
 ![alt text](https://b.thumbs.redditmedia.com/sT__G66niEkmufUHLXiNTybPzealUticrwdEp0xplNk.png)
