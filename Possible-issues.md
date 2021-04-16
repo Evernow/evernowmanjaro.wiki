@@ -9,6 +9,16 @@
 
 2. Your GPU cannot load the correct drivers. With tested images like these that are known to have working Nvidia drivers, this is more likely to do with something with your GPU. Try loading with the open source drivers if you have an Nvidia GPU.
 
+Exceptions to this: 
+
+Nvidia GPUs older than ~2010 must boot up with the open source Nvidia drivers. This ISO includes the drivers for the main line and the LTS branch.
+
+GPUs supported by the main drivers can be found here under supported products: https://www.nvidia.com/Download/driverResults.aspx/172376/en-us
+
+GPUs supported by the LTS branch can be found here under supported products: https://www.nvidia.com/Download/driverResults.aspx/168290/en-us
+
+Manjaro has dropped support for older Nvidia drivers due to Nvidia themselves dropping support for them. [While there are methods to patch them back in](https://forum.manjaro.org/t/howto-get-legacy-340xx-nvidia-drivers-back/46969), I do not intend to do so, as the testing would have to fall back on me to make sure downgrading packages will not break other packages.
+
 3. Laptop... Uh, goodluck with that.
 
 
