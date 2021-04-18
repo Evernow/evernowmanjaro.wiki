@@ -73,7 +73,7 @@ If you have an Nvidia GPU select `Proprietary drivers`.
 12. Scroll with your arrow keys to boot with the appropriate driver.
 
 
-
+# Using the tools in the Manjaro USB
 
 ![](https://i.imgur.com/MGSXrdf.png)
 
