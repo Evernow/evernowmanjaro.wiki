@@ -80,7 +80,8 @@ If you have an Nvidia GPU select `Proprietary drivers`.
 ## GPU Stress testing
 1. Go to your desktop and click the "GPU Stress test" desktop file.
 
-2. You will see three windows pop up, one will be glmark, which will just show random models, leave that alone. Another one will be furmark which will take up your entire screen. Go to the top right and click the left most icon to minimize it. After that you will see Unigine Heaven. Click start after making sure to disabling fullscreen by unchecking the fullscreen box.
+2. You will see two windows pop up, one will be furmark which will take up your entire screen. Go to the top right and click the left most icon to minimize it if you wish to run Unigine Heaven too. After that you will see Unigine Heaven. Click start after making sure to disabling fullscreen by unchecking the fullscreen box. Note that you will be running two GPU stress tests at once like this, so expect your system to slow to a crawl.
+
 
 3. Run these three at the same time for about an hour. You can launch the "GPU monitoring" application by clicking it on the desktop to see temps and GPU usage 
 
