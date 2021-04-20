@@ -75,7 +75,7 @@ If you have an Nvidia GPU select `Proprietary drivers`.
 
 # Using the tools in the Manjaro USB
 
-![](https://i.imgur.com/MGSXrdf.png)
+![](https://i.imgur.com/0e73nkk.png)
 
 ## GPU Stress testing
 1. Go to your desktop and click the "GPU Stress test" desktop file.
