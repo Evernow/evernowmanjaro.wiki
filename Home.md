@@ -2,11 +2,11 @@
 
 ## Requirements
 
-1. 4 GB of ram
+1. At least 4 GB of ram
 
-2. A 4 GB USB stick
+2. A USB stick with at least 4GB of capacity
 
-3. A working internet connection to download the ISO and etcher. Internet connection is not required afterwards
+3. A working internet connection to download the ISO and Rufus. Internet connection is not required afterwards
 
 ## Getting it setup
 
