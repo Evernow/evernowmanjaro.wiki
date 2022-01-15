@@ -2,9 +2,9 @@
 
 ## Requirements
 
-1. At least 4 GB of ram
+1. At least 8 GB of ram
 
-2. A USB stick with at least 4GB of capacity
+2. A USB stick with at least 8GB of capacity
 
 3. A working internet connection to download the ISO and Rufus. Internet connection is not required afterwards
 
